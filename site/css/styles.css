@@ -483,6 +483,13 @@ h1, h2, h3 { font-family: var(--font-display); color: var(--text); font-weight: 
 @media (min-width: 960px) { .services-grid { grid-template-columns: repeat(3, 1fr); } }
 
 .services-cta { text-align: center; }
+.services-links {
+  max-width: 64ch;
+  margin: 0 auto var(--sp-5);
+  text-align: center;
+  color: var(--text-muted);
+}
+.how-we-work-ctas { justify-content: center; margin-top: 0; }
 .link-arrow { color: var(--gold-400); font-weight: 700; font-size: 14px; }
 .link-arrow:hover { color: var(--gold-300); }
 
@@ -879,7 +886,7 @@ h1, h2, h3 { font-family: var(--font-display); color: var(--text); font-weight: 
 .values-grid { display: grid; grid-template-columns: 1fr; gap: var(--sp-4); }
 @media (min-width: 640px) { .values-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (min-width: 960px) { .values-grid { grid-template-columns: repeat(3, 1fr); } }
-/* Contact page grid holds 4 cards (Email, Phone, Studio, Dubai) — 2x2 reads
+/* Contact page grid holds 4 cards (Email, Phone, Licensed office, Meet online) — 2x2 reads
    more balanced than a 3+1 layout with a dangling last card. */
 @media (min-width: 960px) { .values-grid--contact { grid-template-columns: repeat(2, 1fr); } }
 .value-card {
@@ -894,6 +901,7 @@ h1, h2, h3 { font-family: var(--font-display); color: var(--text); font-weight: 
 .value-card h3 { font-size: var(--fs-h3); margin-bottom: var(--sp-2); }
 .value-card p { color: var(--text-muted); font-size: 14px; }
 .value-card .link-arrow { display: inline-block; margin-top: var(--sp-3); }
+.value-card p .link-arrow { display: inline; margin-top: 0; }
 
 /* ---------- About page: "Where we work" location chips ---------- */
 .location-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--sp-3); margin-top: var(--sp-6); }
