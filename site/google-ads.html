@@ -875,6 +875,26 @@ src="https://www.facebook.com/tr?id=1371689131056217&ev=PageView&noscript=1"
   (() => {
     "use strict";
 
+    /* GA4 events via the gtag.js already on the page. Never send form
+       field values like name, phone or website, only the budget band. */
+    const track = (name, params) => {
+      if (typeof window.gtag === "function") window.gtag("event", name, params || {});
+    };
+
+    document.addEventListener("click", (event) => {
+      const link = event.target.closest("a");
+      if (!link) return;
+      if (link.matches('a[data-cta="whatsapp"]')) {
+        const where = link.closest(".page-hero") ? "hero"
+          : link.classList.contains("wa-float") ? "floating"
+          : link.closest(".form-error") ? "form-error"
+          : "other";
+        track("whatsapp_click", { link_location: where, transport_type: "beacon" });
+      } else if (link.matches('a[href^="tel:"]')) {
+        track("phone_click", { transport_type: "beacon" });
+      }
+    });
+
     const form = document.getElementById("ads-lead-form");
     if (form) {
       const wrap = form.closest(".ads-lead-wrap");
@@ -895,6 +915,11 @@ src="https://www.facebook.com/tr?id=1371689131056217&ev=PageView&noscript=1"
             headers: { Accept: "application/json" },
           });
           if (!response.ok) throw new Error("Formspree request failed");
+          track("generate_lead", {
+            form_id: "ads-lead-form",
+            lead_source: "google-ads-page",
+            budget: form.elements.budget.value,
+          });
           form.hidden = true;
           successEl.hidden = false;
           successEl.focus();
