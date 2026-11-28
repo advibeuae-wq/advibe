@@ -636,7 +636,7 @@ h1, h2, h3 { font-family: var(--font-display); color: var(--text); font-weight: 
   transition: max-height var(--dur-reveal) var(--ease-out);
 }
 .faq-answer p { padding: 0 var(--sp-5) var(--sp-4); color: var(--text-muted); }
-.faq-item.open .faq-answer { max-height: 240px; }
+.faq-item.open .faq-answer { max-height: 480px; }
 
 /* ---------- Final CTA ---------- */
 .final-cta { text-align: center; }

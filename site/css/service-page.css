@@ -151,3 +151,150 @@
 .portfolio-tile.is-placeholder svg { width: 26px; height: 26px; color: var(--gold-400); }
 .portfolio-tile.is-placeholder h3 { font-size: 15px; margin: 0; }
 .portfolio-tile.is-placeholder span { font-size: 12px; color: var(--text-faint); }
+
+/* ---------- Paired CTAs (primary + secondary) ----------
+   Hero, case-study CTA and final CTA all offer the free ad score
+   alongside the consultation. Wraps to a stack on narrow screens. */
+.btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--sp-3);
+}
+.page-hero .btn-row { margin-top: var(--sp-6); }
+.page-hero .btn-row .btn { margin-top: 0; }
+@media (max-width: 479px) {
+  .btn-row { flex-direction: column; align-items: stretch; }
+  .btn-row .btn { justify-content: center; }
+}
+
+/* ---------- Pricing: single plan panel ----------
+   One plan, so no comparison-card grid. A top band carries the price
+   and the three terms buyers ask about first (VAT, ownership, notice);
+   below it, what's included and what isn't sit side by side as a
+   spec sheet. */
+.plan-panel {
+  max-width: 1080px;
+  margin: 0 auto;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.plan-summary {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--sp-5);
+  padding: var(--sp-5);
+  background: var(--bg-elevated-2);
+  border-bottom: 1px solid var(--border);
+}
+@media (min-width: 860px) {
+  .plan-summary { grid-template-columns: 1fr 1fr; gap: var(--sp-7); padding: var(--sp-6); align-items: end; }
+}
+.plan-summary h3 { font-size: var(--fs-h3); }
+.plan-price { margin-top: var(--sp-3); color: var(--text-muted); font-size: var(--fs-body-lg); }
+.plan-price .data {
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 1.1;
+  margin-right: var(--sp-2);
+  background: var(--gold-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+@media (max-width: 768px) { .plan-price .data { font-size: 44px; display: block; } }
+.plan-fit { margin-top: var(--sp-3); color: var(--text-muted); max-width: 40ch; }
+
+.plan-basics { display: flex; flex-direction: column; gap: var(--sp-3); }
+.plan-basics li {
+  font-size: 15px;
+  color: var(--text-muted);
+  line-height: 1.55;
+  padding-left: var(--sp-3);
+  border-left: 2px solid var(--gold-600);
+}
+.plan-basics strong { color: var(--text); }
+
+.plan-details {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--sp-5);
+  padding: var(--sp-5);
+}
+@media (min-width: 860px) {
+  .plan-details { grid-template-columns: 1fr 1fr; gap: var(--sp-7); padding: var(--sp-6); }
+}
+.plan-list-title {
+  font-size: 16px;
+  color: var(--gold-300);
+  margin-bottom: var(--sp-2);
+}
+.plan-list li {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: var(--sp-3) 0;
+  border-top: 1px solid var(--border);
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--text-muted);
+}
+.plan-list li strong { color: var(--text); font-weight: 700; }
+.plan-list.is-excluded li strong { color: var(--text-muted); }
+
+/* ---------- Free ad score teaser ----------
+   Copy + button on the left, the six audit questions on the right,
+   marked with empty check boxes: they are questions the visitor
+   answers, not features we claim. */
+.score-teaser {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--sp-6);
+  max-width: 1080px;
+  margin: 0 auto;
+  align-items: center;
+}
+/* Mobile order: copy, checklist, button (the copy ends with a colon that
+   introduces the list). Desktop: copy + button left, checklist right. */
+@media (min-width: 960px) {
+  .score-teaser {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: "copy list" "cta list";
+    column-gap: var(--sp-7);
+    row-gap: var(--sp-5);
+  }
+  .score-teaser-copy { grid-area: copy; align-self: end; }
+  .score-checklist { grid-area: list; }
+  .score-teaser-cta { grid-area: cta; align-self: start; }
+}
+.score-teaser-cta { justify-self: start; }
+@media (max-width: 479px) { .score-teaser-cta { justify-self: stretch; justify-content: center; } }
+.score-teaser-copy h2 { font-size: var(--fs-h2); line-height: 1.2; }
+.score-teaser-copy p { margin-top: var(--sp-4); font-size: var(--fs-body-lg); color: var(--text-muted); max-width: 48ch; }
+
+.score-checklist {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: var(--sp-3) var(--sp-5);
+}
+.score-checklist li {
+  position: relative;
+  padding: var(--sp-3) 0 var(--sp-3) var(--sp-5);
+  color: var(--text);
+  line-height: 1.5;
+}
+.score-checklist li + li { border-top: 1px solid var(--border); }
+.score-checklist li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: calc(var(--sp-3) + 4px);
+  width: 16px;
+  height: 16px;
+  border: 1.5px solid var(--gold-400);
+  border-radius: 4px;
+}
