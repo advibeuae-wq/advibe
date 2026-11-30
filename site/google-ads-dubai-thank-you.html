@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    analytics_storage: 'denied', ad_storage: 'denied',
+    ad_user_data: 'denied', ad_personalization: 'denied',
+    wait_for_update: 500
+  });
+</script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-TJPLWSMK');</script>
+<!-- End Google Tag Manager -->
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" id="silktide-consent-manager-css" href="https://cdn.jsdelivr.net/gh/silktide/consent-manager@v2.0.1/silktide-consent-manager.css" integrity="sha384-EdMq+R+YOnsbelo08wPenoTlnxbAyxI11NMIxzugx/qAsbh64KcOkqxYqq6pfvO/" crossorigin="anonymous">
+<style id="silktide-consent-manager-overrides">
+#stcm-wrapper {
+  --boxShadow: -5px 5px 10px 0px #00000012, 0px 0px 50px 0px #0000001a;
+  --fontFamily: Helvetica Neue, Segoe UI, Arial, sans-serif;
+  --primaryColor: #533BE2;
+  --backgroundColor: #FFFFFF;
+  --textColor: #4B494B;
+  --backdropBackgroundColor: #00000033;
+  --backdropBackgroundBlur: 0px;
+  --iconColor: #533BE2;
+  --iconBackgroundColor: #FFFFFF;
+}
+</style>
+<script src="https://cdn.jsdelivr.net/gh/silktide/consent-manager@v2.0.1/silktide-consent-manager.js" integrity="sha384-5Pt34uiIbCsvfiiZXoLi4HRf/YBXjr9c8e+gYeVo9smUaInNHYVtc8NZ8wUnXJIq" crossorigin="anonymous"></script>
+<script>
+window.silktideConsentManager.init({
+  backdrop: {
+    show: true
+  },
+  icon: {
+    position: "bottomLeft"
+  },
+  prompt: {
+    position: "bottomRight"
+  },
+  consentTypes: [
+    {
+      id: "essential",
+      label: "Essential",
+      description: "<p>These cookies are necessary for the website to function properly and cannot be switched off. They help with things like logging in and setting your privacy preferences.</p>",
+      required: true,
+      onAccept: function() {
+        console.log("Add logic for the required Essential consent type here");
+      }
+    },
+    {
+      id: "analytics",
+      label: "Analytics",
+      description: "<p>These cookies help us improve the site by tracking which pages are most popular and how visitors move around the site.</p>",
+      required: false,
+      defaultValue: true,
+      gtag: "analytics_storage"
+    },
+    {
+      id: "marketing",
+      label: "Marketing",
+      description: "<p>These cookies are used by us and our advertising partners to show you relevant ads on this site and elsewhere, and to measure how those campaigns perform.</p>",
+      required: false,
+      gtag: [
+        "ad_storage",
+        "ad_user_data",
+        "ad_personalization"
+      ]
+    }
+  ],
+  text: {
+    prompt: {
+      description: "<p>We use cookies on our site to enhance your user experience, provide personalized content, and analyze our traffic.</p>",
+      acceptAllButtonText: "Accept all",
+      acceptAllButtonAccessibleLabel: "Accept all cookies",
+      rejectNonEssentialButtonText: "Reject non-essential",
+      rejectNonEssentialButtonAccessibleLabel: "Reject all non-essential cookies",
+      preferencesButtonText: "Preferences",
+      preferencesButtonAccessibleLabel: "Toggle preferences"
+    },
+    preferences: {
+      title: "Customize your cookie preferences",
+      description: "<p>We respect your right to privacy. You can choose not to allow some types of cookies. Your cookie preferences will apply across our website.</p>",
+      saveButtonText: "Save and close",
+      saveButtonAccessibleLabel: "Save your cookie preferences",
+      creditLinkText: "Get this banner for free",
+      creditLinkAccessibleLabel: "Get this banner for free"
+    }
+  }
+});
+</script>
+<!-- generate_lead: fires once per real submission. The landing page sets the flag only after
+     the backend confirms {status:"ok"}; it is removed BEFORE the push, so a refresh, back-button
+     visit or direct visit to this URL finds nothing and fires nothing. -->
+<script>
+  (function () {
+    try {
+      if (sessionStorage.getItem('advibe_lead_submitted') === '1') {
+        sessionStorage.removeItem('advibe_lead_submitted');
+        window.dataLayer.push({ event: 'generate_lead', lead_source: 'google_ads_dubai_audit_form' });
+      }
+    } catch (e) { /* sessionStorage unavailable: the landing page fires generate_lead itself in that case */ }
+  })();
+</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, follow">
+<title>Thank You | Advibe Agency</title>
+<meta name="description" content="Your free Google Ads audit request has been received.">
+<meta name="theme-color" content="#0e0e0e">
+
+<link rel="icon" type="image/png" href="images/favicon-32.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap">
+
+<!-- Tailwind Play CDN: fine for testing, NOT for production. Compile to a static CSS file before real ad spend. -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          ink: '#0e0e0e',
+          card: '#111111',
+          body: '#e2e2e2',
+          muted: '#a6a6a6',
+          brand: { DEFAULT: '#9354FF', hover: '#8442f5' },
+          lilac: '#d4bbff'
+        },
+        fontFamily: {
+          display: ['Montserrat', 'system-ui', 'sans-serif'],
+          sans: ['"Nunito Sans"', 'system-ui', 'sans-serif']
+        }
+      }
+    }
+  };
+</script>
+<style>
+  .btn-fill { font-family: Montserrat, system-ui, sans-serif; font-weight: 700; font-size: 19px; line-height: 1.2; }
+  :focus-visible { outline: 2px solid #d4bbff; outline-offset: 3px; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { transition-duration: 0.01ms !important; }
+  }
+</style>
+</head>
+<body class="flex min-h-screen flex-col bg-ink font-sans text-[17px] leading-relaxed text-body antialiased">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TJPLWSMK"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<header class="border-b border-white/10">
+  <div class="mx-auto flex h-16 max-w-6xl items-center px-4 sm:px-6">
+    <a href="/" class="flex items-center rounded">
+      <img src="images/advibe-logo.png" alt="Advibe" width="832" height="334" class="h-8 w-auto">
+    </a>
+  </div>
+</header>
+
+<main class="flex flex-1 items-center px-4 py-16 sm:px-6">
+  <div class="mx-auto w-full max-w-2xl rounded-2xl border border-white/15 bg-card px-6 py-12 text-center sm:px-12 sm:py-16">
+    <span class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-brand/20 text-lilac" aria-hidden="true">
+      <svg class="h-7 w-7" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 0 1 0 1.4l-8 8a1 1 0 0 1-1.4 0l-4-4a1 1 0 1 1 1.4-1.4L8 12.6l7.3-7.3a1 1 0 0 1 1.4 0z" clip-rule="evenodd"/></svg>
+    </span>
+    <h1 class="mt-6 font-display text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-4xl">Thank you — your audit request is in.</h1>
+    <p class="mx-auto mt-5 max-w-lg text-lg text-body">Our team will review your business and advertising details and get back to you shortly with what we find. No obligation, no sales pressure — just a clear look at where your budget stands.</p>
+    <div class="mt-10 flex flex-col items-center gap-5">
+      <a href="https://wa.me/971501390421?text=Hello%20Advibe%2C%20I%27m%20interested%20in%20your%20free%20Google%20Ads%20audit%20for%20my%20business%20in%20Dubai.%20Please%20share%20the%20details." target="_blank" rel="noopener" data-wa-location="thank_you"
+         class="btn-fill inline-flex items-center justify-center gap-2 rounded-full bg-brand px-7 py-4 text-white transition-colors duration-200 hover:bg-brand-hover">
+        <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.8 14.03c-.25.69-1.44 1.32-2 1.37-.51.05-1.15.07-1.86-.12-.43-.13-.98-.32-1.68-.62-2.96-1.28-4.9-4.27-5.04-4.47-.15-.2-1.2-1.6-1.2-3.05 0-1.45.76-2.17 1.03-2.46.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.25.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.49-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.01 2.1 1.33 2.4 1.48.3.15.47.12.65-.07.17-.2.74-.86.94-1.16.2-.3.39-.25.66-.15.27.1 1.72.81 2.01.96.3.15.49.22.57.34.07.12.07.71-.17 1.4z"/></svg>
+        Chat on WhatsApp
+      </a>
+      <a href="/" class="rounded font-semibold text-lilac underline underline-offset-4 hover:text-white">Back to Homepage</a>
+    </div>
+  </div>
+</main>
+
+<footer class="border-t border-white/10 py-8">
+  <p class="mx-auto max-w-6xl px-4 text-sm text-muted sm:px-6">© 2026 Advibe Agency FZ-LLC. Google Ads Management, Dubai, UAE.</p>
+</footer>
+
+<script>
+  document.addEventListener('click', function (e) {
+    var link = e.target.closest && e.target.closest('a[href]');
+    if (!link) return;
+    var href = link.getAttribute('href') || '';
+    if (href.indexOf('https://wa.me/') === 0) {
+      window.dataLayer.push({ event: 'whatsapp_click', wa_location: link.getAttribute('data-wa-location') || 'unknown' });
+    } else if (href.indexOf('tel:') === 0) {
+      window.dataLayer.push({ event: 'phone_click', phone_location: link.getAttribute('data-phone-location') || 'unknown' });
+    }
+  });
+</script>
+</body>
+</html>
