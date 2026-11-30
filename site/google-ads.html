@@ -916,7 +916,8 @@ src="https://www.facebook.com/tr?id=1371689131056217&ev=PageView&noscript=1"
           });
           if (!response.ok) throw new Error("Formspree request failed");
           track("generate_lead", {
-            form_id: "ads-lead-form",
+            form_id: "ads_lead_form",
+            page_path: location.pathname,
             lead_source: "google-ads-page",
             budget: form.elements.budget.value,
           });

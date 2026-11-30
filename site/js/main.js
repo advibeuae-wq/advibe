@@ -3,6 +3,14 @@
 
   const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+  /* GA4 lead event, sent only after Formspree confirms success. Only the
+     form's id and the page path go to GA, never what the visitor typed. */
+  const trackLead = (formId) => {
+    if (typeof window.gtag === "function") {
+      window.gtag("event", "generate_lead", { form_id: formId, page_path: location.pathname });
+    }
+  };
+
   /* ---------- Mobile nav ---------- */
   const navToggle = document.querySelector(".nav-toggle");
   const mobileNav = document.querySelector(".mobile-nav");
@@ -299,6 +307,7 @@
           headers: { Accept: "application/json" },
         });
         if (!response.ok) throw new Error("Formspree request failed");
+        trackLead("consultation_modal");
         modalBody.hidden = true;
         successEl.hidden = false;
         successEl.focus?.();
@@ -335,6 +344,7 @@
           headers: { Accept: "application/json" },
         });
         if (!response.ok) throw new Error("Formspree request failed");
+        trackLead("contact_page");
         pageForm.hidden = true;
         successEl.hidden = false;
         successEl.focus?.();

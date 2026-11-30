@@ -220,6 +220,10 @@
         headers: { Accept: "application/json" },
       });
       if (!response.ok) throw new Error("Formspree request failed");
+      // GA4 lead event, only after Formspree confirms success. No answers or contact details sent.
+      if (typeof window.gtag === "function") {
+        window.gtag("event", "generate_lead", { form_id: "audit_score", page_path: location.pathname });
+      }
     } catch (err) {
       errorEl.hidden = false;
     } finally {
