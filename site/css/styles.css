@@ -1087,3 +1087,17 @@ h1, h2, h3 { font-family: var(--font-display); color: var(--text); font-weight: 
 .pillars-grid { display: grid; grid-template-columns: 1fr; gap: var(--sp-4); }
 @media (min-width: 640px) { .pillars-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (min-width: 960px) { .pillars-grid { grid-template-columns: repeat(4, 1fr); } }
+
+/* Silktide consent preferences title: the local copy of silktide-consent-manager.js
+   renders it as <p class="stcm-modal-title"> instead of <h1>, so each page keeps a single H1.
+   Mirrors the CDN rule "#stcm-modal h1". line-height and opacity undo Silktide's
+   "#stcm-modal p" rule (24px / 0.8), which never applied to the old <h1>. */
+#stcm-modal .stcm-modal-title {
+  font-family: var(--fontFamily);
+  color: var(--textColor);
+  font-size: 24px;
+  font-weight: 500;
+  margin: 0;
+  line-height: inherit;
+  opacity: 1;
+}

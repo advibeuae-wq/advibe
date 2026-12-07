@@ -33,7 +33,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   --iconBackgroundColor: #FFFFFF;
 }
 </style>
-<script src="https://cdn.jsdelivr.net/gh/silktide/consent-manager@v2.0.1/silktide-consent-manager.js" integrity="sha384-5Pt34uiIbCsvfiiZXoLi4HRf/YBXjr9c8e+gYeVo9smUaInNHYVtc8NZ8wUnXJIq" crossorigin="anonymous"></script>
+<script src="js/silktide-consent-manager.js"></script>
 <script>
 window.silktideConsentManager.init({
   backdrop: {
@@ -146,6 +146,8 @@ window.silktideConsentManager.init({
   };
 </script>
 <style>
+  /* Silktide preferences title (<p class="stcm-modal-title">, was <h1>): this page doesn't load css/styles.css, so the rule is repeated here. */
+  #stcm-modal .stcm-modal-title { font-family: var(--fontFamily); color: var(--textColor); font-size: 24px; font-weight: 500; margin: 0; line-height: inherit; opacity: 1; }
   .btn-fill { font-family: Montserrat, system-ui, sans-serif; font-weight: 700; font-size: 19px; line-height: 1.2; }
   :focus-visible { outline: 2px solid #d4bbff; outline-offset: 3px; }
   @media (prefers-reduced-motion: reduce) {
