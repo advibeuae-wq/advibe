@@ -8,6 +8,9 @@ Advibe Agency is a founder-led performance marketing agency based in Ras Al Khai
 ## Services
 [Full services list](https://advibeagency.me/services.html)
 
+## Projects
+[Projects](https://advibeagency.me/projects.html): websites we've designed and built, and brands we've worked with.
+
 ## Blog
 [Advibe Agency Blog](https://advibeagency.me/blog/) — notes on Google Ads, Meta Ads, SEO, and performance marketing from our own campaigns.
 

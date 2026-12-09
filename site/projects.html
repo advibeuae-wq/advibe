@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    analytics_storage: 'denied', ad_storage: 'denied',
+    ad_user_data: 'denied', ad_personalization: 'denied',
+    wait_for_update: 500
+  });
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TJPLWSMK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" id="silktide-consent-manager-css" href="https://cdn.jsdelivr.net/gh/silktide/consent-manager@v2.0.1/silktide-consent-manager.css" integrity="sha384-EdMq+R+YOnsbelo08wPenoTlnxbAyxI11NMIxzugx/qAsbh64KcOkqxYqq6pfvO/" crossorigin="anonymous">
+<style id="silktide-consent-manager-overrides">
+#stcm-wrapper {
+  --boxShadow: -5px 5px 10px 0px #00000012, 0px 0px 50px 0px #0000001a;
+  --fontFamily: Helvetica Neue, Segoe UI, Arial, sans-serif;
+  --primaryColor: #533BE2;
+  --backgroundColor: #FFFFFF;
+  --textColor: #4B494B;
+  --backdropBackgroundColor: #00000033;
+  --backdropBackgroundBlur: 0px;
+  --iconColor: #533BE2;
+  --iconBackgroundColor: #FFFFFF;
+}
+</style>
+<script src="js/silktide-consent-manager.js"></script>
+<script>
+window.silktideConsentManager.init({
+  backdrop: {
+    show: true
+  },
+  icon: {
+    position: "bottomLeft"
+  },
+  prompt: {
+    position: "bottomRight"
+  },
+  consentTypes: [
+    {
+      id: "essential",
+      label: "Essential",
+      description: "<p>These cookies are necessary for the website to function properly and cannot be switched off. They help with things like logging in and setting your privacy preferences.</p>",
+      required: true,
+      onAccept: function() {
+        console.log("Add logic for the required Essential consent type here");
+      }
+    },
+    {
+      id: "analytics",
+      label: "Analytics",
+      description: "<p>These cookies help us improve the site by tracking which pages are most popular and how visitors move around the site.</p>",
+      required: false,
+      defaultValue: true,
+      gtag: "analytics_storage"
+    },
+    {
+      id: "marketing",
+      label: "Marketing",
+      description: "<p>These cookies are used by us and our advertising partners to show you relevant ads on this site and elsewhere, and to measure how those campaigns perform.</p>",
+      required: false,
+      gtag: [
+        "ad_storage",
+        "ad_user_data",
+        "ad_personalization"
+      ]
+    }
+  ],
+  text: {
+    prompt: {
+      description: "<p>We use cookies on our site to enhance your user experience, provide personalized content, and analyze our traffic.</p>",
+      acceptAllButtonText: "Accept all",
+      acceptAllButtonAccessibleLabel: "Accept all cookies",
+      rejectNonEssentialButtonText: "Reject non-essential",
+      rejectNonEssentialButtonAccessibleLabel: "Reject all non-essential cookies",
+      preferencesButtonText: "Preferences",
+      preferencesButtonAccessibleLabel: "Toggle preferences"
+    },
+    preferences: {
+      title: "Customize your cookie preferences",
+      description: "<p>We respect your right to privacy. You can choose not to allow some types of cookies. Your cookie preferences will apply across our website.</p>",
+      saveButtonText: "Save and close",
+      saveButtonAccessibleLabel: "Save your cookie preferences",
+      creditLinkText: "Get this banner for free",
+      creditLinkAccessibleLabel: "Get this banner for free"
+    }
+  }
+});
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-13QTKV72WV"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-13QTKV72WV');
+</script>
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects | Websites &amp; Brands | Advibe Agency</title>
+<meta name="description" content="Websites Advibe Agency has designed and built for UAE businesses, including Perfyra, KHF Movers and HSF Movers, and the brands we've worked with.">
+<meta property="og:title" content="Projects | Websites &amp; Brands | Advibe Agency">
+<meta property="og:description" content="Websites we've designed and built for UAE businesses, and the brands we've worked with.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://advibeagency.me/projects.html">
+<meta property="og:image" content="https://advibeagency.me/images/og-image-base.png">
+<link rel="canonical" href="https://advibeagency.me/projects.html">
+<link rel="icon" type="image/png" href="images/favicon-32.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Nunito+Sans:wght@400;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/styles.css?v=3">
+<link rel="stylesheet" href="css/tubes-cursor.css">
+<style>
+/* ---------- Projects page ---------- */
+/* Buttons use the site's shared .btn .btn-primary (gold) from css/styles.css. */
+.pj-site .btn svg { width: 14px; height: 14px; flex: none; }
+.page-hero .btn { margin-top: var(--sp-6); }
+.pj-hero { padding-bottom: var(--sp-7); }
+
+/* ---------- Accordions ---------- */
+.pj-work { padding-top: var(--sp-4); }
+.pj-acc { border-top: 1px solid var(--border-strong); }
+.pj-acc:last-child { border-bottom: 1px solid var(--border-strong); }
+
+.pj-acc > summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: var(--sp-4);
+  padding: var(--sp-5) 0;
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+}
+.pj-acc > summary::-webkit-details-marker { display: none; }
+.pj-acc > summary:focus-visible { outline-offset: 4px; }
+
+.pj-acc-title {
+  font-size: var(--fs-h2);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  flex: 1 1 auto;
+  transition: color var(--dur-micro) var(--ease-out);
+}
+.pj-acc > summary:hover .pj-acc-title { color: var(--gold-300); }
+
+.pj-acc-count {
+  flex: none;
+  font-size: 15px;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.pj-acc-icon {
+  position: relative;
+  flex: none;
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border-strong);
+  transition: background var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out), transform 300ms var(--ease-out);
+}
+.pj-acc-icon::before,
+.pj-acc-icon::after {
+  content: "";
+  position: absolute;
+  top: 50%; left: 50%;
+  width: 16px; height: 2px;
+  margin: -1px 0 0 -8px;
+  background: var(--text);
+  border-radius: 2px;
+}
+.pj-acc-icon::after { transform: rotate(90deg); }
+.pj-acc[open] .pj-acc-icon { background: var(--gold-gradient); border-color: var(--gold-400); transform: rotate(45deg); }
+.pj-acc[open] .pj-acc-icon::before,
+.pj-acc[open] .pj-acc-icon::after { background: #201200; }
+
+.pj-acc-body { padding: var(--sp-2) 0 var(--sp-7); }
+.pj-acc[open] .pj-acc-body { animation: pj-open 300ms var(--ease-out); }
+@keyframes pj-open {
+  from { opacity: 0; transform: translateY(-8px); }
+  to   { opacity: 1; transform: none; }
+}
+
+/* ---------- Website cards ---------- */
+.pj-sites {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: var(--sp-5);
+}
+.pj-site {
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+/* Browser bar: shows the real domain each screenshot was taken from */
+.pj-browser {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  padding: 10px var(--sp-3);
+  background: var(--bg-elevated-2);
+  border-bottom: 1px solid var(--border);
+  font-size: 13px;
+  color: var(--text-muted);
+}
+.pj-browser svg { width: 12px; height: 12px; flex: none; color: var(--text-faint); }
+.pj-shot { aspect-ratio: 16 / 10; background: var(--bg-elevated-2); }
+.pj-shot img { width: 100%; height: 100%; object-fit: cover; object-position: top center; }
+
+.pj-site-body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--sp-3);
+  padding: var(--sp-4) var(--sp-4) var(--sp-5);
+  flex: 1 1 auto;
+}
+.pj-tag {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--gold-300);
+  background: rgba(221, 174, 92, 0.12);
+  border: 1px solid rgba(221, 174, 92, 0.35);
+  border-radius: var(--radius-full);
+  padding: 4px 12px;
+}
+.pj-site h3 { font-size: var(--fs-h3); line-height: 1.25; }
+.pj-site p { color: var(--text-muted); line-height: 1.6; }
+.pj-site .btn { margin-top: auto; }
+
+/* ---------- Brand name tiles ---------- */
+.pj-brands {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--sp-3);
+}
+.pj-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-2);
+  min-height: 112px;
+  padding: var(--sp-4);
+  text-align: center;
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--text);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+a.pj-brand { transition: border-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out); }
+a.pj-brand:hover { border-color: var(--gold-400); color: var(--gold-300); }
+a.pj-brand:focus-visible { border-radius: var(--radius-md); }
+
+/* ---------- Closing CTA ---------- */
+.pj-cta .cta-contact-row { margin-top: var(--sp-5); }
+
+@media (max-width: 768px) {
+  .pj-acc > summary { gap: var(--sp-3); padding: var(--sp-4) 0; }
+  .pj-acc-title { font-size: 26px; }
+  .pj-acc-count { display: none; }
+  .pj-acc-icon { width: 40px; height: 40px; }
+  .pj-brands { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pj-brand { min-height: 88px; font-size: 17px; padding: var(--sp-3); }
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://advibeagency.me/#organization",
+  "name": "Advibe Agency FZ-LLC",
+  "url": "https://advibeagency.me/",
+  "logo": "https://advibeagency.me/images/advibe-logo.png",
+  "sameAs": [
+    "https://www.facebook.com/advibeagencyuae",
+    "https://www.instagram.com/advibeagencyuae/",
+    "https://www.tiktok.com/@advibeuae",
+    "https://www.linkedin.com/company/advibeagencyuae/"
+  ],
+  "description": "Advibe Agency is a founder-led performance marketing agency based in Ras Al Khaimah, serving Dubai, Abu Dhabi, and the UAE. Data-driven Google Ads, Meta Ads, and PPC — no account-manager layer.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "VUET1006 Compass Building",
+    "addressLocality": "Ras Al Khaimah",
+    "addressCountry": "AE"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "email": "connect@advibeagency.me",
+    "telephone": "+971501390421",
+    "contactType": "customer service"
+  },
+  "founder": {
+    "@type": "Person",
+    "name": "Abdul Rahim Edavazhikkal",
+    "jobTitle": "Founder & Digital Growth Partner"
+  }
+}
+</script>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1371689131056217');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1371689131056217&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+</head>
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TJPLWSMK"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+<!-- Site-wide TubesCursor background — see js/tubes-cursor.js and css/tubes-cursor.css. -->
+<div id="tubes-cursor-viewport" aria-hidden="true">
+  <canvas id="tubes-cursor-canvas"></canvas>
+</div>
+<div id="tubes-cursor-scrim" aria-hidden="true"></div>
+
+<a href="#main" class="visually-hidden-focusable" style="position:absolute;left:-9999px;top:0;background:var(--gold-400);color:#201200;padding:12px 20px;z-index:200;border-radius:8px;">Skip to content</a>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo" aria-label="Advibe Agency home">
+      <img src="images/advibe-logo.png" alt="Advibe Agency">
+    </a>
+    <nav class="main-nav" aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="blog/index.html">Blog</a></li>
+        <li><a href="index.html#results">Results</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="free-ads-audit.html">Free Ads Audit</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a href="tel:+971501390421" class="btn btn-secondary btn-header-secondary">Book Demo</a>
+      <a href="index.html#contact" class="btn btn-primary">Get Started</a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="blog/index.html">Blog</a></li>
+    <li><a href="index.html#results">Results</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="free-ads-audit.html">Free Ads Audit</a></li>
+  </ul>
+  <a href="index.html#contact" class="btn btn-primary">Get Started</a>
+</nav>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="page-hero pj-hero">
+    <div class="container">
+      <span class="eyebrow reveal">Our Work</span>
+      <h1 class="reveal">Projects we've built</h1>
+      <p class="lede reveal">Websites we've designed and built for UAE businesses, and the brands we've worked with.</p>
+      <a href="contact.html" class="btn btn-primary reveal">Book a Free Consultation</a>
+    </div>
+  </section>
+
+  <!-- Work: native <details> accordions (keyboard + screen reader support built in). First one opens by default. -->
+  <section class="pj-work" aria-label="Our projects">
+    <div class="container">
+
+      <details class="pj-acc" id="web-design" open>
+        <summary>
+          <h2 class="pj-acc-title">Web Design &amp; Development</h2>
+          <span class="pj-acc-count">3 websites</span>
+          <span class="pj-acc-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="pj-acc-body">
+          <ul class="pj-sites">
+
+            <li class="pj-site">
+              <div class="pj-browser" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+                perfyra.com
+              </div>
+              <div class="pj-shot">
+                <img src="images/projects/perfyra.webp" width="960" height="600" alt="Perfyra homepage: perfume e-commerce store with a product banner and shop navigation" loading="lazy" decoding="async">
+              </div>
+              <div class="pj-site-body">
+                <span class="pj-tag">Ecommerce</span>
+                <h3>Perfyra</h3>
+                <p>Built a Shopify e-commerce website for a luxury perfume reseller in Abu Dhabi, from plan to sale.</p>
+                <a href="https://perfyra.com/" class="btn btn-primary" target="_blank" rel="noopener noreferrer" aria-label="Visit website: Perfyra (opens in a new tab)">Visit website
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                </a>
+              </div>
+            </li>
+
+            <li class="pj-site">
+              <div class="pj-browser" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+                khfmovers.com
+              </div>
+              <div class="pj-shot">
+                <img src="images/projects/khf-movers.webp" width="960" height="600" alt="KHF Movers homepage: movers and packers in Dubai, with a quote request form" loading="lazy" decoding="async">
+              </div>
+              <div class="pj-site-body">
+                <span class="pj-tag">Packers &amp; Movers</span>
+                <h3>KHF Movers</h3>
+                <p>Built the website and completed the branding and sale for KHF Packers and Movers, Dubai.</p>
+                <a href="https://khfmovers.com/" class="btn btn-primary" target="_blank" rel="noopener noreferrer" aria-label="Visit website: KHF Movers (opens in a new tab)">Visit website
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                </a>
+              </div>
+            </li>
+
+            <li class="pj-site">
+              <div class="pj-browser" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+                hsfmovers.com
+              </div>
+              <div class="pj-shot">
+                <img src="images/projects/hsf-movers.webp" width="960" height="600" alt="HSF Movers homepage: packers and movers in Dubai, with a quote button and moving photo" loading="lazy" decoding="async">
+              </div>
+              <div class="pj-site-body">
+                <span class="pj-tag">Packers &amp; Movers</span>
+                <h3>HSF Movers</h3>
+                <p>Built the website and completed the branding and sales for HSF Packers and Movers, Dubai.</p>
+                <a href="https://hsfmovers.com/" class="btn btn-primary" target="_blank" rel="noopener noreferrer" aria-label="Visit website: HSF Movers (opens in a new tab)">Visit website
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                </a>
+              </div>
+            </li>
+
+          </ul>
+        </div>
+      </details>
+
+      <details class="pj-acc" id="brands">
+        <summary>
+          <h2 class="pj-acc-title">Brands We've Worked With</h2>
+          <span class="pj-acc-count">6 brands</span>
+          <span class="pj-acc-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="pj-acc-body">
+          <!--
+            BRANDS LIST: one line per brand. Tiles appear in this order.
+
+            To ADD a brand, copy a line and change the name:
+              <li><span class="pj-brand">New Brand Name</span></li>
+
+            To LINK a brand (optional), use this form for that line instead:
+              <li><a class="pj-brand" href="https://example.com/" target="_blank" rel="noopener noreferrer">Brand Name</a></li>
+
+            Then update the count in the heading above ("6 brands").
+          -->
+          <ul class="pj-brands">
+            <li><span class="pj-brand">Med7Online</span></li>
+            <li><span class="pj-brand">Wellnesshopee</span></li>
+            <li><span class="pj-brand">Celestiq Beauty</span></li>
+            <li><span class="pj-brand">VARA23</span></li>
+            <li><span class="pj-brand">DOCIB Healthcare</span></li>
+            <li><span class="pj-brand">Growwell</span></li>
+          </ul>
+        </div>
+      </details>
+
+    </div>
+  </section>
+
+  <!-- Closing CTA -->
+  <section class="final-cta pj-cta section-border-top bg-panel" data-tubes-opacity="0.6">
+    <div class="container">
+      <h2 class="reveal">Want a website or marketing that performs like this?</h2>
+      <a href="contact.html" class="btn btn-primary reveal">Book a Free Consultation</a>
+      <div class="cta-contact-row reveal">
+        <a href="tel:+971501390421">+971 50 139 0421</a>
+        <span aria-hidden="true">·</span>
+        <a href="mailto:connect@advibeagency.me">connect@advibeagency.me</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-card">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="images/advibe-logo.png" alt="Advibe Agency">
+          <p>We build campaigns that convert, sites that perform, and results you can actually measure.</p>
+          <div class="footer-socials">
+            <a href="https://www.facebook.com/advibeagencyuae" target="_blank" rel="noopener noreferrer" aria-label="Advibe Agency on Facebook">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 8h2V5h-2a4 4 0 0 0-4 4v2H9v3h2v7h3v-7h2.5l.5-3H14V9a1 1 0 0 1 1-1z"/></svg>
+            </a>
+            <a href="https://www.instagram.com/advibeagencyuae/" target="_blank" rel="noopener noreferrer" aria-label="Advibe Agency on Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="4"/><circle cx="12" cy="12" r="3.5"/><circle cx="16.2" cy="7.8" r="0.6" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="https://www.tiktok.com/@advibeuae" target="_blank" rel="noopener noreferrer" aria-label="Advibe Agency on TikTok">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M13 3a5.5 5.5 0 0 0 5 5"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/company/advibeagencyuae/" target="_blank" rel="noopener noreferrer" aria-label="Advibe Agency on LinkedIn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="9" width="4" height="11"/><circle cx="5" cy="5" r="1.6"/><path d="M11 20v-8M11 12.5a3 3 0 0 1 6 0V20"/></svg>
+            </a>
+            <a href="https://maps.app.goo.gl/bpVVvuv1mCV2wQYv8" target="_blank" rel="noopener noreferrer" aria-label="Advibe Agency reviews on Google Maps">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l2.4 5 5.5.6-4.1 3.7 1.2 5.4L12 15.5l-4.9 2.7 1.2-5.4-4.1-3.7 5.5-.6z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <nav class="footer-col" aria-label="Quick links">
+          <h3>Quick Links</h3>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="index.html#services">Services</a>
+          <a href="blog/index.html">Blog</a>
+          <a href="index.html#results">Results</a>
+          <a href="contact.html">Contact</a>
+          <a href="free-ads-audit.html">Free Ads Audit</a>
+        </nav>
+
+        <nav class="footer-col" aria-label="Services">
+          <h3>Services</h3>
+          <a href="google-ads.html">Google Ads</a>
+          <a href="google-ads-cost-dubai.html">Google Ads cost in Dubai</a>
+          <a href="meta-ads.html">Meta Ads</a>
+          <a href="tiktok-ads.html">TikTok Ads</a>
+          <a href="linkedin-ads.html">LinkedIn Ads</a>
+          <a href="seo.html">SEO</a>
+          <a href="social-media-management.html">Social Media Management</a>
+          <a href="branding-identity.html">Branding &amp; Identity</a>
+          <a href="web-design-development.html">Web Design &amp; Development</a>
+          <a href="landing-page-cro.html">Landing Page Design &amp; CRO</a>
+          <a href="analytics-tracking-setup.html">Analytics &amp; Tracking Setup</a>
+          <a href="content-creative-production.html">Content &amp; Creative Production</a>
+          <a href="email-sms-marketing.html">Email &amp; SMS Marketing</a>
+        </nav>
+
+        <div class="footer-col footer-contact-col">
+          <h3>Studio &amp; Contact</h3>
+          <span class="footer-eyebrow">Advibe Agency FZ-LLC</span>
+          <address>VUET1006 Compass Building, Ras Al Khaimah, UAE</address>
+          <a href="tel:+971501390421">+971 50 139 0421</a>
+          <a href="mailto:connect@advibeagency.me">connect@advibeagency.me</a>
+          <a href="index.html#contact" class="btn btn-primary">Get Started</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copyright">© <span data-current-year>2026</span> Advibe Agency FZ-LLC. All rights reserved.</p>
+        <p class="footer-quote">"Stop guessing. Start measuring."</p>
+        <nav class="footer-legal" aria-label="Legal">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="js/tubes-cursor.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
