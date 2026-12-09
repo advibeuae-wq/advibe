@@ -103,7 +103,7 @@ h1, h2, h3 { font-family: var(--font-display); color: var(--text); font-weight: 
   justify-content: space-between;
   height: 76px;
 }
-.logo { display: flex; align-items: center; }
+.logo { display: flex; align-items: center; flex: none; } /* never let the nav squeeze the logo */
 .logo img { height: 32px; width: auto; }
 .main-nav { display: none; }
 .main-nav ul { display: flex; gap: var(--sp-6); align-items: center; }
@@ -137,6 +137,12 @@ h1, h2, h3 { font-family: var(--font-display); color: var(--text); font-weight: 
   .main-nav { display: block; }
   .nav-toggle { display: none; }
   .btn-header-secondary { display: inline-flex; }
+}
+/* 900-1199px: 8 nav items + logo + CTA don't fit at the 48px desktop gap,
+   so tighten the gap and keep each label on one line. */
+@media (min-width: 900px) and (max-width: 1199px) {
+  .main-nav ul { gap: var(--sp-4); }
+  .main-nav a { white-space: nowrap; }
 }
 .btn-header-secondary { display: none; }
 
