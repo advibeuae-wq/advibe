@@ -357,3 +357,60 @@
     });
   }
 })();
+
+ 
+/* ---------- Blog posts: turn the FAQ section into an accordion ---------- */
+(() => {
+  "use strict";
+  const heading = [...document.querySelectorAll(".post-article h2")].find((h) =>
+    /^(faqs?|frequently asked questions)$/i.test(h.textContent.trim())
+  );
+  if (!heading) return;
+ 
+  const list = document.createElement("div");
+  list.className = "faq-list";
+  let answer = null;
+  let node = heading.nextElementSibling;
+ 
+  while (node && node.tagName !== "H2") {
+    const next = node.nextElementSibling;
+    if (node.tagName === "H3") {
+      const item = document.createElement("div");
+      item.className = "faq-item";
+ 
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "faq-question";
+      button.setAttribute("aria-expanded", "false");
+      const plus = document.createElement("span");
+      plus.className = "plus";
+      plus.setAttribute("aria-hidden", "true");
+      button.append(node.textContent.trim(), plus);
+ 
+      const panel = document.createElement("div");
+      panel.className = "faq-answer";
+      panel.style.maxHeight = "none";
+      panel.hidden = true;
+ 
+      button.addEventListener("click", () => {
+        const open = item.classList.toggle("open");
+        button.setAttribute("aria-expanded", String(open));
+        panel.hidden = !open;
+      });
+ 
+      node.textContent = "";
+      node.style.margin = "0";
+      node.append(button);
+      item.append(node, panel);
+      list.append(item);
+      answer = panel;
+    } else if (answer) {
+      if (node.tagName === "UL") node.style.padding = "0 24px 16px 44px";
+      answer.append(node);
+    }
+    node = next;
+  }
+ 
+  if (list.children.length) heading.after(list);
+})();
+ 
