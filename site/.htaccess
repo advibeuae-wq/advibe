@@ -1,10 +1,12 @@
 RewriteEngine On
 
-# Canonicalize www to non-www (advibeagency.me is the canonical host;
-# www.advibeagency.me currently serves identical content with no
-# redirect, which is a duplicate-content risk). Placed before the
-# index.html rule so www.../index.html chains through both cleanly
+# Canonical host + scheme: every http:// and every www. request gets ONE
+# permanent (301) redirect to https://advibeagency.me/ + the same path and
+# query string. Combining both conditions avoids a two-hop chain
+# (http://www → https://www → https://non-www) on old links. Placed before
+# the index.html rule so www.../index.html chains through both cleanly
 # rather than looping.
+RewriteCond %{HTTPS} off [OR]
 RewriteCond %{HTTP_HOST} ^www\.advibeagency\.me$ [NC]
 RewriteRule ^(.*)$ https://advibeagency.me/$1 [R=301,L]
 
@@ -13,3 +15,7 @@ RewriteRule ^(.*)$ https://advibeagency.me/$1 [R=301,L]
 # anchored to the root-level file only, so /blog/index.html is untouched.
 RewriteCond %{THE_REQUEST} \s/index\.html[\s?] [NC]
 RewriteRule ^index\.html$ / [R=301,L]
+
+# Removed pages: 410 Gone tells Google to drop them faster than a 404.
+# blog/cms-publishing-test.html was a CMS publishing test post (deleted).
+Redirect gone /blog/cms-publishing-test.html
