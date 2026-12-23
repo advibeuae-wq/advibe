@@ -29,6 +29,8 @@ export const PAGES = [
   { path: "site/contact.html", label: "Contact" },
   { path: "site/free-ads-audit.html", label: "Free Ads Audit" },
   { path: "site/google-ads.html", label: "Google Ads" },
+  { path: "site/google-ads-real-estate.html", label: "Google Ads for Real Estate" },
+  { path: "site/google-ads-tax-consultants.html", label: "Google Ads for Tax Consultancies" },
   { path: "site/meta-ads.html", label: "Meta Ads" },
   { path: "site/tiktok-ads.html", label: "TikTok Ads" },
   { path: "site/linkedin-ads.html", label: "LinkedIn Ads" },

@@ -17,7 +17,17 @@
  */
 
 export const SITE_ORIGIN = "https://advibeagency.me";
-export const DEFAULT_OG_IMAGE = "../images/og-image-base.png";
+export const DEFAULT_OG_IMAGE = `${SITE_ORIGIN}/images/og-image-base.png`;
+
+/** og:image must be an absolute URL or link previews show no picture. The
+ *  editor's upload returns a path relative to site/ ("images/blog/x.png"), and
+ *  older posts carry "../images/...", so both are resolved to the site root. */
+export function absoluteImageUrl(src) {
+  const value = String(src || "").trim();
+  if (!value) return DEFAULT_OG_IMAGE;
+  if (/^https?:\/\//i.test(value)) return value;
+  return `${SITE_ORIGIN}/${value.replace(/^(?:\.{0,2}\/)+/, "")}`;
+}
 
 // ---------- small string helpers ----------
 
@@ -217,7 +227,7 @@ export function renderPostPage({ title, description, category, dateISO, dateLabe
   const canonical = `${SITE_ORIGIN}/blog/${slug}.html`;
   const titleEsc = escapeHtml(title);
   const descEsc = escapeAttr(description);
-  const ogImage = escapeAttr(image || DEFAULT_OG_IMAGE);
+  const ogImage = escapeAttr(absoluteImageUrl(image));
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -557,7 +567,7 @@ export function parsePostPage(html) {
     category,
     readTime,
     dateISO,
-    imageUrl: image === DEFAULT_OG_IMAGE ? "" : image,
+    imageUrl: absoluteImageUrl(image) === DEFAULT_OG_IMAGE ? "" : image,
     body,
   };
 }
