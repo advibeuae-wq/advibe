@@ -1,12 +1,13 @@
 # Advibe Agency
 
-Advibe Agency is a founder-led performance marketing agency based in Ras Al Khaimah, UAE, helping small and growing businesses across Dubai and the wider UAE turn their marketing spend into measurable growth. Core services: Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads, SEO, Social Media Management, Branding & Identity, Web Design & Development, Landing Page Design & CRO, Analytics & Tracking Setup, Content & Creative Production, and Email & SMS Marketing.
+Advibe Agency is a founder-led performance marketing agency licensed in the Ras Al Khaimah free zone, working with small and growing businesses across Dubai and the wider UAE that want to turn their marketing spend into measurable growth. Core services: Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads, SEO, Social Media Management, Branding & Identity, Web Design & Development, Landing Page Design & CRO, Analytics & Tracking Setup, Content & Creative Production, and Email & SMS Marketing.
 
 ## About
 [About Advibe Agency](https://advibeagency.me/about.html) — founder-led, direct access, no account-manager layer.
 
 ## Services
 [Full services list](https://advibeagency.me/services.html)
+[Google Ads for clinics in Dubai](https://advibeagency.me/google-ads-clinics.html): for single clinics spending up to about AED 10,000 a month on ads. Calls, WhatsApp and forms tracked. From AED 1,000 a month, no VAT added, no lock-in.
 [Google Ads for real estate](https://advibeagency.me/google-ads-real-estate.html): calls, WhatsApp and forms tracked by campaign, from AED 1,000 a month.
 [Google Ads for tax consultancies](https://advibeagency.me/google-ads-tax-consultants.html): Search campaigns for UAE tax, VAT and accounting firms, from AED 1,000 a month.
 
@@ -15,6 +16,9 @@ Advibe Agency is a founder-led performance marketing agency based in Ras Al Khai
 
 ## Blog
 [Advibe Agency Blog](https://advibeagency.me/blog/) — notes on Google Ads, Meta Ads, SEO, and performance marketing from our own campaigns.
+[Google Ads agencies for clinics in Dubai and the UAE, compared](https://advibeagency.me/blog/best-uae-clinic-google-ads-agencies-compared.html)
+[How to choose a clinic Google Ads agency](https://advibeagency.me/blog/the-complete-guide-to-choosing-a-clinic-google-ads-agency.html)
+[DHA ad rules for Dubai clinics](https://advibeagency.me/blog/dha-ad-rules-dubai-clinics.html)
 
 ## Contact
 [Get in touch](https://advibeagency.me/contact.html)
